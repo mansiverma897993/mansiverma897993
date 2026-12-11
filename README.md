@@ -77,11 +77,6 @@
 
 `Rust` `Solana` `Anchor` `Static Analysis` `syn` `SARIF 2.1.0` `CLI + API`
 
-[![](https://visitcount.itsvg.in/api?id=mansiverma897993&icon=0&color=0)](https://visitcount.itsvg.in)
-<div align="center"><br>
-  <img src="https://raw.githubusercontent.com/mansiverma897993/mansiverma897993/output/activity-graph.svg"
-       height="300"
-       alt="Mansi's GitHub Activity Graph" />
-</div>
+
 
   
