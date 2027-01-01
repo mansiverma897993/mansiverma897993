@@ -6,7 +6,7 @@
 - Open-source contributor to **Qualcomm (GenieX) 21 merged PRs, Juspay 8+ merged PRs, Floci 15+ merged PRs, Nvidia 4+ , Microsoft**, and many more.
 - Expertise in **Full-Stack Software Development, Rust, TypeScript, and AI/ML**, with additional experience in Web3 and Solana.
 - **3x AWS Certified , Solutions Architect Associate, ML Engineer Associate** and **2× Hackathon Winner**.
-- - Creator and Maintainer of ReRu an open-source, Redis-compatible server built in Rust, selected for SWoC.
+- Creator and Maintainer of ReRu an open-source, Redis-compatible server built in Rust, selected for SWoC.
 - Currently diving deeper into **AI Inference, Inference Optimization, Systems Programming, and High-Performance Computing**.
 
 
