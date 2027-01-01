@@ -71,11 +71,7 @@
 
 `TypeScript` `Next.js 15` `Fastify` `Prisma + pgvector` `BullMQ` `Autonomous Agents` `RBAC + Audit`
 
-### [Robox](https://github.com/mansiverma897993/Robox)
 
-> A Rust-native security auditor for Solana and Anchor programs. It parses Rust source with `syn`, classifies the program, runs deterministic security rules, and maps how instructions, accounts, PDAs, CPIs, and token flows relate every finding explainable and pinned to an exact code location rather than an opaque score. Usable three ways: a web dashboard for interactive review, a CLI for local scans and CI gates, and a REST/WebSocket API, exporting to PDF, JSON, Markdown, or SARIF 2.1.0.
-
-`Rust` `Solana` `Anchor` `Static Analysis` `syn` `SARIF 2.1.0` `CLI + API`
 
 
 
